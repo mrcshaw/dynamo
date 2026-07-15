@@ -1,0 +1,27 @@
+{
+    "id": "f559e320-5197-4752-b5ed-316b7fd26d79",
+    "started_at": "2026-07-15T17:09:52.154913",
+    "finished_at": "2026-07-15T17:09:52.459180",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 1,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "reward_stats": {},
+                "exception_stats": {
+                    "RuntimeError": [
+                        "log-report__bqtoDBU"
+                    ]
+                }
+            }
+        }
+    }
+}
